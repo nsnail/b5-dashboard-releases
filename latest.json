@@ -1,8 +1,8 @@
 {
- "versionName": "0.8.9",
- "versionCode": 53,
- "size": 777963,
- "sha256": "018a8b6aa5e99cc9c7f173f0538ffc04ad7d3b74681f4c5d18e78819b2fe225a",
- "apk": "https://raw.githubusercontent.com/nsnail/b5-dashboard-releases/main/apk/B5-0.8.9.apk",
- "notes": "### 变更\n- 天气图表横轴改为每 6 小时一根刻度线，标具体整点钟点；最左端标数据刷新时间（HH:mm）。"
+ "versionName": "0.9.0",
+ "versionCode": 54,
+ "size": 778291,
+ "sha256": "5a4e02d330e70c2216160644a2d2d42b37ca61941644fbcc3a05511e4904d469",
+ "apk": "https://raw.githubusercontent.com/nsnail/b5-dashboard-releases/main/apk/B5-0.9.0.apk",
+ "notes": "### 新增\n- 定位地址模块：在仪表右下角显示当前具体地址（第一行街道+门牌，第二行市区街道社区），每 1 分钟刷新，位移不足 30 米时不重复请求；默认位置 X+94 / Y-81，可在设置页调位置、显示 / 隐藏、缩放。市区名来自 BigDataCloud，街道来自 Photon（均免密钥），繁体字自动转简体。\n- 天气首行最右端显示天气所在地（市+区，13 号灰字）。\n\n### 变更\n- 设置页拆成「常规 / 布局 / 后鱼眼 / 更新 / 高级」五个标签页，不再全部挤在一页；布局页里每个组件默认收起，点组件名展开它的位置与缩放滑块。\n- 布局偏好版本升到 6：升级时清除定位地址模块的旧偏移。"
 }
