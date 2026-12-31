@@ -1,0 +1,8 @@
+{
+ "versionName": "0.8.1",
+ "versionCode": 45,
+ "size": 743583,
+ "sha256": "cb75e86efc86e7234750f4e4df56bb11f88afe95ef32bb4f57681e0fe1ea9c6d",
+ "apk": "https://raw.githubusercontent.com/nsnail/b5-dashboard-releases/main/apk/B5-0.8.1.apk",
+ "notes": "### 修复\n- 发布流水线：修复提取版本说明的脚本在 Actions 运行环境中报错，导致 0.8.0 未能生成 Release（0.8.0 功能同本版，请直接使用 0.8.1）。"
+}
