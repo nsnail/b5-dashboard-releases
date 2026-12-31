@@ -1,8 +1,8 @@
 {
- "versionName": "0.8.5",
- "versionCode": 49,
- "size": 744079,
- "sha256": "76bf236766ecc83bd3575e84d689f1357d85594deb55f46a62407cc48a9220ca",
- "apk": "https://raw.githubusercontent.com/nsnail/b5-dashboard-releases/main/apk/B5-0.8.5.apk",
- "notes": "### 变更\n- 后鱼眼摄像头画面向右（顺时针）微转约 1.5°。"
+ "versionName": "0.8.6",
+ "versionCode": 50,
+ "size": 760663,
+ "sha256": "5c7685c67f5fe44dfa0d24e87602e17d7b8bc8deb7b3f4ec20403d447d04e234",
+ "apk": "https://raw.githubusercontent.com/nsnail/b5-dashboard-releases/main/apk/B5-0.8.6.apk",
+ "notes": "### 新增\n- 设置页新增「后鱼眼画面调节」：旋转、左右、上下、视野（缩放）四项，滑块或 −/+ 按钮以 0.1° 微调，仪表屏上的摄像头画面实时变化，自动保存；可单项重置或全部重置。0 即出厂标定画面。\n\n### 修复\n- 瞬时油耗数值偏大（怠速显示约 30，系统界面 2.8）：原先读的字段不是 L/h。改读与系统界面一致的 DID 109，单位改为 L/h。"
 }
