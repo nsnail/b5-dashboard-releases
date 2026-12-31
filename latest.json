@@ -1,8 +1,8 @@
 {
- "versionName": "0.8.4",
- "versionCode": 48,
- "size": 744047,
- "sha256": "726b370043117ff1205774fee22407a5f6489c0a7c17cf8a5aa3b3eba454ae97",
- "apk": "https://raw.githubusercontent.com/nsnail/b5-dashboard-releases/main/apk/B5-0.8.4.apk",
- "notes": "### 新增\n- 后鱼眼摄像头小窗右上角用黄色小字显示实际绘制帧率（每秒刷新）。\n\n### 变更\n- 取消后鱼眼摄像头小窗的渲染节流，恢复约 24 帧/秒的原始帧率，画面更流畅（代价是 CPU 比 0.8.3 略高：应用进程约 +3.5 个百分点，`surfaceflinger` 约 +9 个百分点，单核占用）。0.8.0 起加入的节流及其数据说明作废。"
+ "versionName": "0.8.5",
+ "versionCode": 49,
+ "size": 744079,
+ "sha256": "76bf236766ecc83bd3575e84d689f1357d85594deb55f46a62407cc48a9220ca",
+ "apk": "https://raw.githubusercontent.com/nsnail/b5-dashboard-releases/main/apk/B5-0.8.5.apk",
+ "notes": "### 变更\n- 后鱼眼摄像头画面向右（顺时针）微转约 1.5°。"
 }
