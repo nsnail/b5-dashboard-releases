@@ -1,8 +1,8 @@
 {
- "versionName": "0.8.1",
- "versionCode": 45,
- "size": 743583,
- "sha256": "cb75e86efc86e7234750f4e4df56bb11f88afe95ef32bb4f57681e0fe1ea9c6d",
- "apk": "https://raw.githubusercontent.com/nsnail/b5-dashboard-releases/main/apk/B5-0.8.1.apk",
- "notes": "### 修复\n- 发布流水线：修复提取版本说明的脚本在 Actions 运行环境中报错，导致 0.8.0 未能生成 Release（0.8.0 功能同本版，请直接使用 0.8.1）。"
+ "versionName": "0.8.2",
+ "versionCode": 46,
+ "size": 743671,
+ "sha256": "c6c8d34a03307f11f5b46daaf46860d1e10b923719882bfc408c1bae924c4fd9",
+ "apk": "https://raw.githubusercontent.com/nsnail/b5-dashboard-releases/main/apk/B5-0.8.2.apk",
+ "notes": "### 新增\n- 布局调整新增「瞬时油耗（能耗第三行）」，可单独调整瞬时油耗的 X/Y 位置；此前它跟随「综合油耗 / 驱动占比」一起移动，升级时会沿用它原来的偏移，位置不变。"
 }
