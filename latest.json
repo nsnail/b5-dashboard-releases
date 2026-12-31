@@ -1,8 +1,8 @@
 {
- "versionName": "0.8.2",
- "versionCode": 46,
- "size": 743671,
- "sha256": "c6c8d34a03307f11f5b46daaf46860d1e10b923719882bfc408c1bae924c4fd9",
- "apk": "https://raw.githubusercontent.com/nsnail/b5-dashboard-releases/main/apk/B5-0.8.2.apk",
- "notes": "### 新增\n- 布局调整新增「瞬时油耗（能耗第三行）」，可单独调整瞬时油耗的 X/Y 位置；此前它跟随「综合油耗 / 驱动占比」一起移动，升级时会沿用它原来的偏移，位置不变。"
+ "versionName": "0.8.3",
+ "versionCode": 47,
+ "size": 743891,
+ "sha256": "e4a420c7325241b2b749051bb198a33c689dc40d6996e4a448be6679d9bfb965",
+ "apk": "https://raw.githubusercontent.com/nsnail/b5-dashboard-releases/main/apk/B5-0.8.3.apk",
+ "notes": "### 修复\n- 修复后鱼眼摄像头画面冻结（0.8.0 起）：渲染节流把某一帧的通知丢掉后，系统不再通知后续帧，画面停在旧帧。现在被节流的帧会延后补一次绘制。\n\n### 更正\n- 0.8.0 的「性能」小节里的实测数据（应用进程约 21%→9%、`surfaceflinger` 34%→12%）是在画面冻结时测得，偏低。画面正常时的实测：摄像头小窗约 24→15 帧/秒，应用进程约 18%→14.5%、`surfaceflinger` 约 32%→23%（单核占用）。"
 }
